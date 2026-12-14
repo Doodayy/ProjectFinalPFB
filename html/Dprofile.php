@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="/css/Design.css">
 </head>
 <body>
-    <?php include __DIR__."/components/navbar.php"?>
+    <?php include __DIR__."../components/header.php"?>
 
     <main class="doctorProfileMain">
         <section class="doctorProfile">

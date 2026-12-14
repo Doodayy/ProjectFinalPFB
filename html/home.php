@@ -8,7 +8,7 @@
 </head>
 
 <body>
-    <?php include __DIR__."/components/header.php"?>
+    <?php include __DIR__."../components/header.php"?>
 
     <main>
         <section class="HeroHome">
@@ -16,7 +16,7 @@
             <p>Meet some of our doctors!</p>
 
             <div class="artikelContainer">
-                <?php include __DIR__."/components/doctorCard.php"?>
+                <?php include __DIR__."../components/doctorCard.php"?>
                 <article class="artikelDetail">
                     <h3>Theola</h3>
                     <span> <b>Specialty : </b> Dental</span>
