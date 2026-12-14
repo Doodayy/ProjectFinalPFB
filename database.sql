@@ -7,6 +7,7 @@ CREATE TABLE users (
   user_id INT(10) PRIMARY KEY,
   name VARCHAR(50) NOT NULL UNIQUE,
   email VARCHAR(120) NOT NULL UNIQUE,
+  phone_number VARCHAR(13) NOT NULL UNIQUE,
   password VARCHAR(255) NOT NULL,
   role ENUM('admin', 'member', 'guest') NOT NULL DEFAULT 'guest'
 );
