@@ -13,7 +13,7 @@ function query($query) {
     $result = $db->query($query);
 
     if ($result instanceof mysqli_result) {
-        return $result-> fetchall(MYSQLI_ASSOC);
+        return $result-> fetch_all(MYSQLI_ASSOC);
 
     }
     return $result;
