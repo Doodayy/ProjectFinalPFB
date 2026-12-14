@@ -1,14 +1,7 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home</title>
-    <link rel="stylesheet" href="../css/Design.css">
-</head>
-
-<body>
-    <?php include __DIR__."/../components/header.php"?>
+    <?php 
+    $title = "Home";
+    include __DIR__."/../components/header.php"
+    ?>
 
     <main>
         <section class="HeroHome">
@@ -23,7 +16,7 @@
                     <span> <b>Rating : </b> 4.5/5</span>
                     <span> <b>Fee : </b> Rp.100.000</span>
                     <span> <b>Location : </b> Sunib</span>
-                    <a class="articleButton" href="Dprofile.php">View Profile</a>
+                    <a class="articleButton" href="Dprofile.html">View Profile</a>
                 </article>
                 <article class="artikelDetail">
                     <h3>Theola</h3>
@@ -31,10 +24,10 @@
                     <span> <b>Rating : </b> 4.5/5</span>
                     <span> <b>Fee : </b> Rp.100.000</span>
                     <span> <b>Location : </b> Sunib</span>
-                    <a class="articleButton" href="Dprofile.php">View Profile</a>
+                    <a class="articleButton" href="Dprofile.html">View Profile</a>
                 </article>
 
-            </div>
+            <div>
         </section>
     </main>
 
