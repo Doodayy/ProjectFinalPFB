@@ -1,6 +1,16 @@
-<?php 
+<?php
 $title = "Home";
-include __DIR__."/../components/header.php"
+include __DIR__."/database.php";
+
+$doctors = query("
+    SELECT d.doctor_id, d.doctor_name, d.price_rate, d.rating, d.clinic_location, s.specialty_name
+    FROM doctors d
+    JOIN specialties s ON d.specialty_id = s.specialty_id
+    ORDER BY d.rating DESC
+    LIMIT 3
+");
+
+include __DIR__."/../components/header.php";
 ?>
 
     <main>
@@ -9,25 +19,10 @@ include __DIR__."/../components/header.php"
             <p>Meet some of our doctors!</p>
 
             <div class="artikelContainer">
-                <?php include __DIR__."/../components/doctorCard.php"?>
-                <article class="artikelDetail">
-                    <h3>Theola</h3>
-                    <span> <b>Specialty : </b> Dental</span>
-                    <span> <b>Rating : </b> 4.5/5</span>
-                    <span> <b>Fee : </b> Rp.100.000</span>
-                    <span> <b>Location : </b> Sunib</span>
-                    <a class="articleButton" href="Dprofile.php">View Profile</a>
-                </article>
-                <article class="artikelDetail">
-                    <h3>Theola</h3>
-                    <span> <b>Specialty : </b> Dental</span>
-                    <span> <b>Rating : </b> 4.5/5</span>
-                    <span> <b>Fee : </b> Rp.100.000</span>
-                    <span> <b>Location : </b> Sunib</span>
-                    <a class="articleButton" href="Dprofile.php">View Profile</a>
-                </article>
-
-            <div>
+                <?php foreach ($doctors as $doctor): ?>
+                    <?php include __DIR__."/../components/doctorCard.php"; ?>
+                <?php endforeach; ?>
+            </div>
         </section>
     </main>
 
