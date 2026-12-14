@@ -1,13 +1,7 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Doctors</title>
-    <link rel="stylesheet" href="../css/Design.css">
-</head>
-<body>
-    <?php include __DIR__."/../components/header.php"?>
+<?php 
+$title = "Doctors";
+include __DIR__."/../components/header.php"
+?>
 
     <main class="doctorMain">
         <section>
@@ -51,8 +45,4 @@
 
     </main>
 
-    <footer>
-        <p>DocHelp &copy; 2026</p>
-    </footer>
-</body>
-</html>
+<?php include __DIR__."/../components/footer.php"

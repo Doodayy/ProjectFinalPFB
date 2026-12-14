@@ -1,7 +1,7 @@
-    <?php 
-    $title = "Home";
-    include __DIR__."/../components/header.php"
-    ?>
+<?php 
+$title = "Home";
+include __DIR__."/../components/header.php"
+?>
 
     <main>
         <section class="HeroHome">
@@ -31,9 +31,4 @@
         </section>
     </main>
 
-    <footer>
-        <p>DocHelp &copy; 2026</p>
-    </footer>
-    
-</body>
-</html>
+<?php include __DIR__."/../components/footer.php"
