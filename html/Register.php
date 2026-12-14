@@ -7,17 +7,7 @@
     <link rel="stylesheet" href="/css/Design.css">
 </head>
 <body>
-    <header>
-        <a class="LogoTitle" href="Home.html">DocHelp</a>
-        <div class="PageTitle">
-            <a href="Home.html">Home</a>
-            <a href="Doctors.html">Doctors</a>
-        </div>
-        <div class="navLinks">
-            <a class="loginButton" href="Login.html">Login</a>
-            <a class="registerButton" href="Register.html">Register</a>
-        </div>
-    </header>
+    <?php include __DIR__."/components/navbar.php"?>
     
     <main>
         <section class="formMain">
