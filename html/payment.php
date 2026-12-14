@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="/css/Design.css">
 </head>
 <body>
-    <?php include __DIR__."../components/header.php"?>
+    <?php include __DIR__."/../components/header.php"?>
 
     <main class="paymentMain">
         <section class="doctorFee">
