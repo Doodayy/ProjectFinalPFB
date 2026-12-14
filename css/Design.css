@@ -1,0 +1,384 @@
+main {
+    flex: 1;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background-color: #ffffff;
+    padding: 1rem;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    border-bottom: solid 1px rgb(225, 225, 225);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.LogoTitle {
+    color: rgb(25, 68, 209);
+    font-weight: bold;
+    font-size: 25px;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.PageTitle {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.PageTitle a {
+    text-decoration: none;
+    color:rgb(127, 127, 127);
+}
+
+.navLinks a {
+    padding: 10px 20px;
+    border: solid 1px rgb(25, 68, 209);
+    border-radius: 5px;
+    text-decoration: none;
+    color: rgb(127, 127, 127);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.navLinks a:hover {
+    background-color: rgb(25, 68, 209);
+    color: #ffffff;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.navLinks {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Home Page Article */
+
+.HeroHome {
+    padding: 50px 130px;
+}
+
+.HeroHome h1 {
+    margin-bottom: 10px;
+}
+
+.HeroHome p {
+    margin-bottom: 18px;
+}
+
+.artikelContainer {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.artikelDetail {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    width: 100%;
+    background-color: #ffffff;
+    border-radius: 6px;
+    border: solid 1px rgb(225, 225, 225);
+}
+
+.artikelDetail span {
+    margin-bottom: 5px;
+}
+
+.artikelDetail h3 {
+    margin-bottom: 8px;
+}
+
+.articleButton {
+    text-decoration: none;
+    color: white;
+    background-color: rgb(25, 68, 209);
+    width: 27%;
+    padding: 10px;
+    margin: 10px 0 1px;
+    border-radius: 5px;
+    text-align: center;
+    font-size: 13px;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #ffffff;
+    color: rgb(127, 127, 127);
+    text-align: left;
+    padding: 1rem;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    padding: 20px 50px;
+    border-top: solid 1px rgb(225, 225, 225);
+}
+
+/* Dprofile */
+
+.doctorProfile{
+    padding: 20px 200px ;
+    display: flex;
+    flex-direction: column;
+}
+
+.doctorProfile h1{
+    margin-bottom: 20px;
+}
+
+.doctorProfileMain {
+    max-width: 110%;              
+    margin: 0 auto;                  
+    padding: 20px;
+    min-height: calc(100vh - 150px);  
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.profileContainer{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    padding: 20px;
+    border: solid 1px #ccc;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+
+.profileContainer span{
+    margin-bottom: 10px;
+}
+
+.profileContainer h2 {
+    margin-bottom: 20px;
+}
+
+.scheduleContainer{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    padding: 20px;
+    border: solid 1px #ccc;
+    border-radius: 10px;
+}
+
+.scheduleContainer h2 {
+    margin-bottom: 20px;
+}
+
+
+.tableSchedule {
+    border-collapse: collapse;
+}
+
+.tableSchedule th, td{
+    border: #ccc 1px solid;
+    text-align: left;
+    padding: 5px;
+}
+
+.tableSchedule th{
+    background-color: #e2e2e2
+}
+
+/* register */
+.FormContainer{
+    background-color: white;
+    padding: 20px;
+    border: solid 1px #ccc;
+    border-radius: 10px;
+}
+
+.FormContainer label {
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+#Form {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.formMain {
+    max-width: 60%;              
+    margin: 0 auto;                  
+    padding: 20px;
+    min-height: calc(100vh - 150px);  
+    display: flex;
+    flex-direction: column;
+    justify-content: center;   
+}
+
+
+.formMain h1{
+    margin-bottom: 20px;
+}
+
+#Form input{
+    height: 30px;
+    border: solid rgb(177, 177, 177) 1px;
+    border-radius: 5px;
+}
+
+.button1 {
+    background-color: rgb(25, 68, 209);
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    width: 17%;
+    margin-top: 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    text-align: center;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+/* Doctors */
+
+.doctorMain h1 {
+    margin-bottom: 20px;
+}
+
+.doctorMain {
+    max-width: 80%;              
+    margin: 0 auto;                  
+    padding: 20px;
+    min-height: calc(100vh - 150px);  
+    display: flex;
+    flex-direction: column;
+    justify-content: center;  
+    max-width: 60%;
+    margin-bottom: 50px;
+}
+
+.filterContainer {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    padding: 20px;
+    border: solid 1px #ccc;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.detailContainer {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    padding: 20px;
+    border: solid 1px #ccc;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.detailContainer span,
+.detailContainer p {
+    margin-bottom: 5px;
+}
+
+.detailContainer h2 {
+    margin-bottom: 10px;
+}
+
+.filterContainer input,
+.filterContainer select {
+    padding: 10px;
+    margin-bottom: 10px;
+    border: solid 1px #ccc;
+    border-radius: 5px;
+}
+
+.filterContainer label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+
+
+/* Booking */
+.bookingMain {
+    padding: 20px 200px ;
+}
+
+.bDoctorContainer {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    padding: 20px;
+    border: solid 1px #ccc;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+#bDoctorForm {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+#bDoctorForm input{
+    border: solid rgb(177, 177, 177) 1px;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+#bDoctorForm select{
+    border: solid rgb(177, 177, 177) 1px;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+#bDoctorForm label {
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+.bDoctorSlotsContainer {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    padding: 20px;
+    border: solid 1px #ccc;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+#bDoctorSlotsForm {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+#bDoctorSlotsForm select{
+    border: solid rgb(177, 177, 177) 1px;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+#bDoctorSlotsForm label {
+    margin-top: 5px;
+    font-weight: bold;
+}
