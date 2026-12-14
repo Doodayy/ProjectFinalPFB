@@ -8,17 +8,7 @@
 </head>
 
 <body>
-    <header>
-        <a class="LogoTitle" href="/html/Home.html">DocHelp</a>
-        <div class="PageTitle">
-            <a href="/html/Home.html">Home</a>
-            <a href="/html/Doctors.html">Doctors</a>
-        </div>
-        <div class="navLinks">
-            <a class="loginButton" href="/html/Login.html">Login</a>
-            <a class="registerButton" href="/html/Register.html">Register</a>
-        </div>
-    </header>
+    <?php include __DIR__."/components/navbar.php"
 
     <main>
         <section class="HeroHome">
