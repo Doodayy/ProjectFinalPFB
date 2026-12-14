@@ -8,8 +8,7 @@
 </head>
 
 <body>
-    <?php include __DIR__."/components/navbar.php"
-    ?>
+    <?php include __DIR__."/components/header.php"?>
 
     <main>
         <section class="HeroHome">
@@ -17,14 +16,7 @@
             <p>Meet some of our doctors!</p>
 
             <div class="artikelContainer">
-                <article class="artikelDetail">
-                    <h3>Theola</h3>
-                    <span> <b>Specialty : </b> Dental</span>
-                    <span> <b>Rating : </b> 4.5/5</span>
-                    <span> <b>Fee : </b> Rp.100.000</span>
-                    <span> <b>Location : </b> Sunib</span>
-                    <a class="articleButton" href="Dprofile.html">View Profile</a>
-                </article>
+                <?php include __DIR__."/components/doctorCard.php"?>
                 <article class="artikelDetail">
                     <h3>Theola</h3>
                     <span> <b>Specialty : </b> Dental</span>
