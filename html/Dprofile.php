@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Doctor profile</title>
-    <link rel="stylesheet" href="/../css/Design.css">
+    <link rel="stylesheet" href="../css/Design.css">
 </head>
 <body>
     <?php include __DIR__."/../components/header.php"?>
@@ -39,7 +39,7 @@
                 </table>
             </div>
 
-            <a href="booking.html" class="button1">Book Appointment</a>
+            <a href="booking.php" class="button1">Book Appointment</a>
         </section>
     </main>
     

@@ -4,5 +4,5 @@
     <span> <b>Rating : </b> 4.5/5</span>
     <span> <b>Fee : </b> Rp.100.000</span>
     <span> <b>Location : </b> Sunib</span>
-    <a class="articleButton" href="Dprofile.html">View Profile</a>
+    <a class="articleButton" href="Dprofile.php">View Profile</a>
 </article>

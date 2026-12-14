@@ -4,9 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home</title>
-    <link rel="stylesheet" href="/../css/Design.css">
+    <link rel="stylesheet" href="../css/Design.css">
 </head>
-<?php include __DIR__."/../components/header.php"?>
 
 <body>
     <?php include __DIR__."/../components/header.php"?>
@@ -24,7 +23,7 @@
                     <span> <b>Rating : </b> 4.5/5</span>
                     <span> <b>Fee : </b> Rp.100.000</span>
                     <span> <b>Location : </b> Sunib</span>
-                    <a class="articleButton" href="Dprofile.html">View Profile</a>
+                    <a class="articleButton" href="Dprofile.php">View Profile</a>
                 </article>
                 <article class="artikelDetail">
                     <h3>Theola</h3>
@@ -32,10 +31,10 @@
                     <span> <b>Rating : </b> 4.5/5</span>
                     <span> <b>Fee : </b> Rp.100.000</span>
                     <span> <b>Location : </b> Sunib</span>
-                    <a class="articleButton" href="Dprofile.html">View Profile</a>
+                    <a class="articleButton" href="Dprofile.php">View Profile</a>
                 </article>
 
-            <div>
+            </div>
         </section>
     </main>
 
