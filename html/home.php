@@ -16,7 +16,7 @@ include __DIR__."/../components/header.php"
                     <span> <b>Rating : </b> 4.5/5</span>
                     <span> <b>Fee : </b> Rp.100.000</span>
                     <span> <b>Location : </b> Sunib</span>
-                    <a class="articleButton" href="Dprofile.html">View Profile</a>
+                    <a class="articleButton" href="Dprofile.php">View Profile</a>
                 </article>
                 <article class="artikelDetail">
                     <h3>Theola</h3>
@@ -24,7 +24,7 @@ include __DIR__."/../components/header.php"
                     <span> <b>Rating : </b> 4.5/5</span>
                     <span> <b>Fee : </b> Rp.100.000</span>
                     <span> <b>Location : </b> Sunib</span>
-                    <a class="articleButton" href="Dprofile.html">View Profile</a>
+                    <a class="articleButton" href="Dprofile.php">View Profile</a>
                 </article>
 
             <div>
