@@ -31,4 +31,4 @@ include __DIR__."/../components/header.php"
 
     </main>
     
-<?php include __DIR__."/../components/footer.php"
+<?php include __DIR__."/../components/footer.php" ?>
