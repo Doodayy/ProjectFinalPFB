@@ -388,3 +388,61 @@ footer {
     color: #c0392b;
     margin-bottom: 10px;
 }
+
+/* Payments */
+
+/* Payment */
+.paymentMain {
+    padding: 20px 200px ;
+}
+
+.doctorFeeContainer {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    padding: 20px;
+    border: solid 1px #ccc;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.doctorFeeContainer h2 {
+    margin-bottom: 10px;
+}
+
+.doctorFeeContainer span {
+    margin-bottom: 5px;
+}
+
+.paymentProofContainer {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    padding: 20px;
+    border: solid 1px #ccc;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+#paymentProofForm {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+#paymentProofForm input{
+    border: solid rgb(177, 177, 177) 1px;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+#paymentProofForm select{
+    border: solid rgb(177, 177, 177) 1px;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+#paymentProofForm label {
+    margin-top: 5px;
+    font-weight: bold;
+}
