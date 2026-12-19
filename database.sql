@@ -42,6 +42,7 @@ CREATE TABLE appointments (
   user_id INT(10) NOT NULL,
   doctor_id INT(10) NOT NULL,
   time_slot TIME NOT NULL,
+  appointment_date DATE NOT NULL,
   status VARCHAR(20) NOT NULL,
   FOREIGN KEY (user_id) REFERENCES users(user_id) ON DELETE CASCADE,
   FOREIGN KEY (doctor_id) REFERENCES doctors(doctor_id) ON DELETE CASCADE
