@@ -446,3 +446,28 @@ footer {
     margin-top: 5px;
     font-weight: bold;
 }
+
+/* dashboard */
+
+/* Dashboard */
+.dashboardMain {
+    padding: 20px 100px 80px;
+}
+
+.dashboardMain h1 {
+    margin-bottom: 20px;
+}
+
+.tableAppointment {
+    width: 100%;
+    background-color: white;
+}
+
+.tableButton {
+    text-decoration: none;
+    color: white;
+    background-color: rgb(25, 68, 209);
+    padding: 6px 14px;
+    border-radius: 5px;
+    font-size: 13px;
+}

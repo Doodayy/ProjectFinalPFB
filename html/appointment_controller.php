@@ -68,3 +68,19 @@ function create_appointment($user_id, $doctor_id, $date, $time) {
 
     return $id;
 }
+
+function get_appointments_by_user($user_id) {
+    $user_id = (int) $user_id;
+
+    $res = query("SELECT a.appointment_id, a.appointment_date, a.time_slot,
+            a.status AS appointment_status, d.doctor_name, p.status AS payment_status
+        FROM appointments a
+        JOIN doctors d ON a.doctor_id = d.doctor_id
+        LEFT JOIN payments p ON p.appointment_id = a.appointment_id
+        WHERE a.user_id = $user_id
+        ORDER BY a.appointment_date DESC, a.time_slot DESC");
+    if (!$res || count($res) == 0) {
+        return [];
+    }
+    return $res;
+}
