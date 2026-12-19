@@ -53,3 +53,28 @@ function get_random_doctors($limit) {
     }
     return $res;
 }
+
+function get_doctor_by_id($id) {
+    $id = (int) $id;
+
+    $res = query("SELECT d.*, s.specialty_name
+        FROM doctors d
+        JOIN specialties s ON d.specialty_id = s.specialty_id
+        WHERE d.doctor_id = $id");
+    if (!$res || count($res) == 0) {
+        return null;
+    }
+    return $res[0];
+}
+
+function get_schedules_by_doctor($doctor_id) {
+    $doctor_id = (int) $doctor_id;
+
+    $res = query("SELECT * FROM schedules
+        WHERE doctor_id = $doctor_id
+        ORDER BY FIELD(day_of_week, 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'), start_time");
+    if (!$res || count($res) == 0) {
+        return [];
+    }
+    return $res;
+}
