@@ -382,3 +382,9 @@ footer {
     margin-top: 5px;
     font-weight: bold;
 }
+
+/* error */
+.error {
+    color: #c0392b;
+    margin-bottom: 10px;
+}
