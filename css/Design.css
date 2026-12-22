@@ -38,7 +38,7 @@ header {
 
 .PageTitle {
     display: flex;
-    gap: 10px;
+    gap: 20px;
     align-items: center;
 }
 
@@ -195,7 +195,7 @@ footer {
 .tableSchedule th, td{
     border: #ccc 1px solid;
     text-align: left;
-    padding: 5px;
+    padding: 12px 14px;
 }
 
 .tableSchedule th{
@@ -478,7 +478,7 @@ footer {
 .adminMain {
     max-width: 80%;
     margin: 0 auto;
-    padding: 20px 20px 100px;
+    padding: 40px 20px 120px;
     
 }
 
@@ -531,4 +531,18 @@ footer {
 .proofImage {
     width: 120px;
     border-radius: 5px;
+}
+
+.adminMain .filterContainer {
+    padding: 24px;
+    margin-bottom: 28px;
+}
+
+.adminMain .filterContainer label {
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+
+.adminMain .filterContainer .tableSchedule input {
+    margin-bottom: 0;
 }
