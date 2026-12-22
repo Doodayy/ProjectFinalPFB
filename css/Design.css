@@ -451,7 +451,9 @@ footer {
 
 /* Dashboard */
 .dashboardMain {
-    padding: 20px 100px 80px;
+    max-width: 60%;
+    margin: 0 auto;
+    padding: 20px 20px 80px;
 }
 
 .dashboardMain h1 {
@@ -465,9 +467,11 @@ footer {
 
 .tableButton {
     text-decoration: none;
-    color: white;
-    background-color: rgb(25, 68, 209);
+    color: rgb(25, 68, 209);
+    background-color: white;
+    border: solid 1px rgb(25, 68, 209);
     padding: 6px 14px;
     border-radius: 5px;
     font-size: 13px;
+    white-space: nowrap;
 }
