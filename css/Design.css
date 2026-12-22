@@ -472,3 +472,63 @@ footer {
     border-radius: 5px;
     font-size: 13px;
 }
+
+/* Admin */
+
+.adminMain {
+    max-width: 80%;
+    margin: 0 auto;
+    padding: 20px 20px 100px;
+    
+}
+
+.adminMain h1 {
+    margin-bottom: 20px;
+}
+
+.success {
+    color: #1e8449;
+    margin-bottom: 10px;
+}
+
+.filterContainer textarea {
+    padding: 10px;
+    margin-bottom: 10px;
+    border: solid 1px #ccc;
+    border-radius: 5px;
+}
+
+.tableActions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.tableActions select {
+    padding: 6px;
+    border: solid 1px #ccc;
+    border-radius: 5px;
+}
+
+.saveButton,
+.deleteButton {
+    color: white;
+    border: none;
+    padding: 7px 14px;
+    border-radius: 5px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.saveButton {
+    background-color: rgb(25, 68, 209);
+}
+
+.deleteButton {
+    background-color: #dc2626;
+}
+
+.proofImage {
+    width: 120px;
+    border-radius: 5px;
+}
