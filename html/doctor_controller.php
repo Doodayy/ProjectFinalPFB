@@ -1,5 +1,6 @@
 <?php
 require_once __DIR__ . "/database.php";
+define("DAYS", ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]);
 
 function get_all_doctors() {
     $res = query("SELECT d.*, s.specialty_name
