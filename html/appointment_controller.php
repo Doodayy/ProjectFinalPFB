@@ -84,3 +84,33 @@ function get_appointments_by_user($user_id) {
     }
     return $res;
 }
+
+function get_all_appointments() {
+    $res = query("SELECT a.*, u.name AS patient_name, d.doctor_name
+        FROM appointments a
+        JOIN users u ON a.user_id = u.user_id
+        JOIN doctors d ON a.doctor_id = d.doctor_id
+        ORDER BY a.appointment_id");
+    if (!$res || count($res) == 0) {
+        return [];
+    }
+    return $res;
+}
+
+function update_appointment_status($id, $status) {
+    $id = (int) $id;
+
+    if (!in_array($status, ["waiting", "completed", "canceled"])) {
+        return "Invalid appointment status";
+    }
+
+    query("UPDATE appointments SET status = '$status' WHERE appointment_id = $id");
+    return "";
+}
+
+function delete_appointment($id) {
+    $id = (int) $id;
+
+    query("DELETE FROM appointments WHERE appointment_id = $id");
+    return "";
+}
