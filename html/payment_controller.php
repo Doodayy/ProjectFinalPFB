@@ -55,3 +55,27 @@ function pay($detail, $amount, $file) {
 
     return "";
 }
+
+function get_all_payments() {
+    $res = query("SELECT p.*, u.name AS patient_name, d.doctor_name
+        FROM payments p
+        JOIN appointments a ON p.appointment_id = a.appointment_id
+        JOIN users u ON a.user_id = u.user_id
+        JOIN doctors d ON a.doctor_id = d.doctor_id
+        ORDER BY p.payment_id");
+    if (!$res || count($res) == 0) {
+        return [];
+    }
+    return $res;
+}
+
+function update_payment_status($id, $status) {
+    $id = (int) $id;
+
+    if (!in_array($status, ["pending", "approved", "rejected"])) {
+        return "Invalid payment status";
+    }
+
+    query("UPDATE payments SET status = '$status' WHERE payment_id = $id");
+    return "";
+}
