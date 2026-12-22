@@ -11,7 +11,7 @@ include __DIR__ . "/../components/header.php";
 
     <main class="dashboardMain">
         <section>
-            <h1>My Appointments</h1>
+            <h1>Patient Dashboard</h1>
 
             <?php if (count($appointment_list) == 0): ?>
                 <p>You have no appointment yet.</p>
@@ -33,17 +33,13 @@ include __DIR__ . "/../components/header.php";
                                 <td><?= $appointment["doctor_name"] ?></td>
                                 <td><?= $appointment["appointment_date"] ?></td>
                                 <td><?= substr($appointment["time_slot"], 0, 5) ?></td>
-                                <td><?= $appointment["appointment_status"] ?></td>
-                                <td><?= $appointment["payment_status"] ?? "not paid" ?></td>
+                                <td><?= ucfirst($appointment["appointment_status"]) ?></td>
+                                <td><?= ucwords($appointment["payment_status"] ?? "not paid") ?></td>
                                 <td>
-                                    <?php if ($appointment["appointment_status"] == "canceled"): ?>
+                                    <?php if ($appointment["appointment_status"] == "canceled" || $appointment["payment_status"] == "approved"): ?>
                                         -
-                                    <?php elseif ($appointment["payment_status"] == null || $appointment["payment_status"] == "rejected"): ?>
-                                        <a href="payment.php?id=<?= $appointment["appointment_id"] ?>" class="tableButton">Pay</a>
-                                    <?php elseif ($appointment["payment_status"] == "pending"): ?>
-                                        Waiting for review
                                     <?php else: ?>
-                                        Paid
+                                        <a href="payment.php?id=<?= $appointment["appointment_id"] ?>" class="tableButton">Pay / Update Proof</a>
                                     <?php endif; ?>
                                 </td>
                             </tr>

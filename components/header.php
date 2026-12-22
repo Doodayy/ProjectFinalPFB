@@ -14,7 +14,7 @@
             <a href="home.php">Home</a>
             <a href="Doctors.php">Doctors</a>
             <?php if ($role == "member"): ?>
-                <a href="booking.php">Booking</a>
+                <a href="booking.php">Book</a>
                 <a href="dashboard.php">Dashboard</a>
             <?php elseif ($role == "admin"): ?>
                 <a href="specialties.php">Specialties</a>
@@ -28,7 +28,7 @@
                 <a class="loginButton" href="Login.php">Login</a>
                 <a class="registerButton" href="Register.php">Register</a>
             <?php else: ?>
-                <span><?= $curr_user["name"] ?></span>
+                <span>Hi, <?= $curr_user["name"] ?></span>
                 <a href="logout.php">Logout</a>
             <?php endif; ?>
         </div>
